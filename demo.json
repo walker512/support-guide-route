@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "query": {
+    "audience": "public",
+    "model": "atelier-virtual-a",
+    "runtime_version": "2.4.0",
+    "symptom": "preview-blank",
+    "evidence": ["reference_change", "component_flags"]
+  },
+  "guides": [
+    {"id":"legacy-preview","audience":"public","model":"atelier-virtual-a","symptom":"preview-blank","min_version":"1.0.0","max_version":"2.4.0","requires":[]},
+    {"id":"current-preview","audience":"public","model":"atelier-virtual-a","symptom":"preview-blank","min_version":"2.4.0","max_version":"2.5.0","requires":["reference_change","component_flags","runtime_version"]},
+    {"id":"internal-preview-appendix","audience":"staff","model":"atelier-virtual-a","symptom":"preview-blank","min_version":"2.4.0","max_version":"2.5.0","requires":[]}
+  ]
+}
